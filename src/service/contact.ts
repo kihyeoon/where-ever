@@ -4,10 +4,10 @@ export const MAX_DESCRIPTION_LENGTH = 500;
 
 export const FormSchema = z.object({
   howDidYouHear: z.enum(["유튜브", "네이버블로그", "인스타그램"], {
-    required_error: "경로를 선택해주세요.",
+    error: "경로를 선택해주세요.",
   }),
   monthlyBudget: z.enum(["1-50", "50-100", "100-300", "300-500"], {
-    required_error: "월 예산을 선택해주세요.",
+    error: "월 예산을 선택해주세요.",
   }),
   problemDescription: z
     .string()
